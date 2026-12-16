@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d38c"/><stop offset=".5" stop-color="#c99343"/><stop offset="1" stop-color="#71431b"/></linearGradient></defs>
+  <symbol id="mark" viewBox="0 0 64 64"><path fill="url(#g)" d="M31.95 7c-6.85 0-12.4 5.55-12.4 12.4 0 4.54 2.44 8.5 6.08 10.66L17 30.8 3.2 21.5l3.9 12.5L1 30.4l8.3 14.1 19.3-8.45H35.4l19.3 8.45L63 30.4 56.9 34l3.9-12.5L47 30.8l-8.63-.74c3.62-2.16 6.03-6.13 6.03-10.66C44.4 12.55 38.84 7 31.95 7Zm0 4.6a7.8 7.8 0 1 1 0 15.6 7.8 7.8 0 0 1 0-15.6ZM27 39h10l2.2 17H24.8L27 39Z"/></symbol>
+  <use href="#mark"/>
+</svg>
